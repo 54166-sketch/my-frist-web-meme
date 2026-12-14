@@ -3,4 +3,4 @@ st.title("แอปพลิเคชั่นเเปลง พ.ศ. เป็
 
 bh_year=st.number_input("กรอกปี พ.ศ. ที่ต้องการเเปลง,value=2569")
 ce_year = bh_year-543
-st.headder(f"ปี ค.ศ. คือ :{ce_year}")
+st.headder(f"ปี ค.ศ. คือ : {ce_year}")
